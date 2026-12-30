@@ -88,3 +88,14 @@ Please check the dataset's current licence and attribution requirements before r
 ## Author
 
 Created as a personal Power BI and data analytics project.
+
+
+
+
+## Data Attribution & Licence
+
+Data source: [TracingInsights/RaceData](https://github.com/TracingInsights/RaceData), originally sourced from the jolpica-f1 project.
+
+The dataset is licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
+
+This project is intended for educational and non-commercial purposes. Data attribution is provided to the original sources.
